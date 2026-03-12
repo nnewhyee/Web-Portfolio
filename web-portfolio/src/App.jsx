@@ -1,11 +1,5 @@
-
 function App() {
-
-    return (
-        <>
-            Hello Vite-React!
-        </>
-    )
+    return <>Hello Vite-React!</>;
 }
 
-export default App
+export default App;
